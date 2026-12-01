@@ -10,8 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@penpot/plugin-styles": "^1.0.0",
-    "@penpot/plugin-types": "^1.0.0",
+    "@penpot/plugin-styles": "^1.6.0",
+    "@penpot/plugin-types": "^1.6.0",
     "fabric": "^6.5.3",
     "lodash": "^4.17.21",
     "react": "^19.0.0",
